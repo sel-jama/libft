@@ -4,6 +4,8 @@
 
 A collection of C utility functions built as a static library. It covers memory and string operations, conversions, output helpers, and bonus linked-list routines.
 
+![Building an archive. Make compiles C sources to objects. The archiver collects them in libft.a.](docs/project-diagram.svg)
+
 ## Build and link
 
 From the repository root, run `make` to build `libft.a`. To include the linked-list routines, run `make bonus` after `make`.
